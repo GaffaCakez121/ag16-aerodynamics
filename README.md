@@ -6,7 +6,7 @@
 
 At 10.14°, interpolating lift and drag separately gives a predicted lift-to-drag ratio of 19.6 against 8.6 measured. The difference is concentrated in the drag estimate.
 
-[Technical study, portfolio pages 8–11](study.pdf) · [Experimental polar](experiment.csv)
+[Portfolio pages 17–21](https://javidgaffar.com/Javid-Gaffar-Engineering-Portfolio.pdf#page=17) · [Standalone study](study.pdf) · [Experimental polar](experiment.csv)
 
 ![AG16 | Experimental polars, RANS and mesh inspection](assets/technical/ag16.png)
 
