@@ -1,4 +1,8 @@
-# AG16 | Experimental polars, RANS and mesh inspection
+# AG16 aerofoil performance
+
+<!-- navigation -->
+[Interactive case study](https://javidgaffar.com/#ag16) · [Full portfolio PDF](https://javidgaffar.com/Javid-Gaffar-Engineering-Portfolio.pdf) · [All eight projects](https://github.com/javidgaffar)
+<!-- /navigation -->
 
 At 10.14°, interpolating lift and drag separately gives a predicted lift-to-drag ratio of 19.6 against 8.6 measured. The difference is concentrated in the drag estimate.
 
